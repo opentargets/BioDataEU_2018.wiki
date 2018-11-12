@@ -5,3 +5,6 @@ EFO:1001260 (alcoholic psychosis) -> MedDRA:10001632 (alcoholic psychosis) -> UM
 EFO:1001260 (alcoholic psychosis) -> MedDRA:10001632 (alcoholic psychosis) -> UMLS:C0033936 (Psychoses, Alcoholic)
 EFO:1001260 (alcoholic psychosis) -> MedDRA:10001632 (alcoholic psychosis) -> UMLS:C0859646 (Other alcoholic hallucinosis)
 ```
+
+Word of caution: some mappings can be inaccurate (there are multiple paths to UMLS and sometimes the automated mapping can narrow or broaden a concept).
+
