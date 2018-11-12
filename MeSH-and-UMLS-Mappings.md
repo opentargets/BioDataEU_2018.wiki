@@ -1,0 +1,7 @@
+One-to-one or one-to-many disease mappings from EFO to UMLS
+```
+EFO:1001260 (alcoholic psychosis) -> MedDRA:10001632 (alcoholic psychosis) -> UMLS:C0338719 (Alcoholic psychosis, other)
+EFO:1001260 (alcoholic psychosis) -> MedDRA:10001632 (alcoholic psychosis) -> UMLS:C0029743 (Other specified alcoholic psychosis)
+EFO:1001260 (alcoholic psychosis) -> MedDRA:10001632 (alcoholic psychosis) -> UMLS:C0033936 (Psychoses, Alcoholic)
+EFO:1001260 (alcoholic psychosis) -> MedDRA:10001632 (alcoholic psychosis) -> UMLS:C0859646 (Other alcoholic hallucinosis)
+```
