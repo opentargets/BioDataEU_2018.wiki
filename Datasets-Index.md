@@ -12,3 +12,5 @@
 
 * [Interaction and Post translational modifications](https://github.com/opentargets/BioDataEU_2018/wiki/Interactions-and-Post-translational-modifications)
 
+* [Disease mapping to MeSH and UMLS](https://github.com/opentargets/BioDataEU_2018/wiki/MeSH-and-UMLS-Mappings)
+
