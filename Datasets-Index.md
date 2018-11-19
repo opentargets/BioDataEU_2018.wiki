@@ -2,6 +2,8 @@
 
 * [Open Targets gene-disease associations](https://github.com/opentargets/BioDataEU_2018/wiki/Gene-Disease-Associations)
 
+* [Combined Open Targets and PharmaProjects gene-disease pairs](https://github.com/opentargets/BioDataEU_2018/wiki/Gene-Disease-Associations-Pprojects)
+
 * [Gene information](https://github.com/opentargets/BioDataEU_2018/wiki/Gene-Information)
 
 * [Disease information](https://github.com/opentargets/BioDataEU_2018/wiki/Disease-Information)
