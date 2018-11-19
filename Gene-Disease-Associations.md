@@ -1,7 +1,7 @@
 ## Open Targets gene-disease associations per datatype and per datasource
 [gene_disease_associations.csv.gz](https://storage.googleapis.com/open-targets-biodatahack2018/version1/gene_disease_associations.csv.gz)
 
-Number of rows x columns: **2,405,594 rows x 33 columns**
+Number of rows x columns: **2,405,594 rows x 38 columns**
 
 This file is a dump of the Open Targets database summarising all the gene-disease associations per type of evidence (genetics, somatic mutations, transcriptomic studies, clinical trials, affected pathways, disease relevant animal model, text-mining) and per source of evidence (Expression Atlas,uniprot,gwas catalog,PheWAS 
  Catalog,eva,Uniprot literature,Genomics England, gene2phenotype, Reactome,SlapEnrich,PROGENy, Phenodigm, cancer gene census, EVA somatic, UniProt Somatic, Intogen, ChEMBL, Europe PMC)
@@ -41,6 +41,11 @@ This file is a dump of the Open Targets database summarising all the gene-diseas
 | intogen| InToGEN cancer driver gene score |
 | chembl| ChEMBL clinical trial score |
 | europepmc| EuroPMC literature score |
+| tissue_label| Relevant tissue name when known |
+| source| GTEx v6 |
+| max_fold_change| gene expression fold change (if mRNA expression in the indicated tissue for this gene is at least 5-fold above the median tissue and within 5-fold of the highest expression tissue) |
+| expression_score | normalised gene expression score for max_fold_change | 
+
 
 ```shell
 head -10 gene_disease_associations.csv
