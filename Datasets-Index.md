@@ -10,6 +10,8 @@
 
 * [Drug information](https://github.com/opentargets/BioDataEU_2018/wiki/Drug-Information)
 
+* [Gene information](https://storage.googleapis.com/biodata-west-hackathon/version1/gene_info_qtq.csv)
+
 * [Disease and Target similarity measurements](https://github.com/opentargets/BioDataEU_2018/wiki/Similarity)
 
 * [Interaction and Post translational modifications](https://github.com/opentargets/BioDataEU_2018/wiki/Interactions-and-Post-translational-modifications)
