@@ -8,8 +8,6 @@
 
 * [Disease information](https://github.com/opentargets/BioDataEU_2018/wiki/Disease-Information)
 
-* [PharmaProjects gene-indication pairs](https://storage.googleapis.com/biodata-west-hackathon/version1/Pprojects_drugs_TTlabel.csv)
-
 * [Drug information](https://github.com/opentargets/BioDataEU_2018/wiki/Drug-Information)
 
 * [Gene information](https://storage.googleapis.com/biodata-west-hackathon/version1/gene_info_qtq.csv)
