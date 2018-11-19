@@ -1,6 +1,6 @@
 ## Combined Open Targets and PharmaProjects gene-indication pairs
 
-Filename: [OpenTargets_Pprojects_drugs_TTlabel.csv](https://storage.googleapis.com/biodata-west-hackathon/version1/OpenTargets_Pprojects_drugs_TTlabel.csv)
+Filename: [OpenTargets_Pprojects_drugs_TTlabel.csv](https://storage.googleapis.com/biodata-west-hackathon/biodata-eu-2018/OpenTargets_Pprojects_drugs_TTlabel.csv)
 
 Number of rows (including header): **8,183**
 
@@ -10,7 +10,7 @@ Informa Business Intelligence, Inc. (Informa) grants you a limited, revocable, n
 
 ## PharmaProjects gene-indication pairs
 
-Filename: [Pprojects_drugs_TTlabel.csv](https://storage.googleapis.com/biodata-west-hackathon/version1/Pprojects_drugs_TTlabel.csv)
+Filename: [Pprojects_drugs_TTlabel.csv](https://storage.googleapis.com/biodata-west-hackathon/biodata-eu-2018/Pprojects_drugs_TTlabel.csv)
 
 This data set is subject to the following terms and conditions.  By downloading these data from this site, you agree to these terms.
 
