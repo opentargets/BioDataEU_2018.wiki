@@ -1,5 +1,5 @@
 ## Open Targets gene-disease associations per datatype and per datasource
-[gene_disease_associations.csv.gz](https://storage.googleapis.com/open-targets-biodatahack2018/biodata-eu-2018/gene_disease_associations_with_expression.csv.gz)
+[gene_disease_associations_with_expression.csv.gz](https://storage.googleapis.com/biodata-west-hackathon/biodata-eu-2018/gene_disease_associations_with_expression.csv.gz)
 
 Number of rows x columns: **2,405,594 rows x 38 columns**
 
